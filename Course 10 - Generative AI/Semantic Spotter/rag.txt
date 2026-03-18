@@ -1,0 +1,8 @@
+layers
+load data - https://www.kaggle.com/datasets/harshit804/ipc-data
+chunk data
+generate embeddings - try different embedding models
+caching layer
+retriever - top k results
+re rank results
+generate answer from results
